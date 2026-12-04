@@ -4,11 +4,14 @@
 
 <div align="center">
 
-# Johan Sudanta Hia
+# JOHAN SUDANTA HIA
 
-**`ISI_PERAN_UTAMA • Contoh: Informatics Student | Security & Tech Practitioner`**
+**`Physical Security Professional | Informatics students | Cyber Security`**
 
-*Membangun karier dan kompetensi secara terukur melalui dokumentasi terbuka, praktik nyata, dan kontrol versi.*
+*[Matius 7:7–8 TB]
+Mintalah, maka akan diberikan kepadamu. Carilah, maka kamu akan mendapatkan. Ketoklah, maka pintu akan dibukakan bagimu. 
+
+Karena setiap orang yang meminta, menerima dan setiap orang yang mencari, mendapat dan setiap orang yang mengetok, baginya pintu dibukakan.*
 
 <br>
 
