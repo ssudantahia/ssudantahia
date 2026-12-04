@@ -94,6 +94,42 @@ graph LR
 <details>
 <summary><strong>Klik untuk melihat arsip timeline 2026</strong></summary>
 
+
+![Status](https://img.shields.io/badge/Status-Aktif_Belajar-2ea44f?style=for-the-badge)
+![Fokus](https://img.shields.io/badge/Fokus-Dasar_Pemrograman-0969da?style=flat-square)
+![Versi](https://img.shields.io/badge/Timeline-v1.0.0-8250df)
+
+![Banner Portofolio](aset/banner-profil.svg)
+
+```diff
++ Baris diawali tanda plus (+) otomatis menjadi warna hijau
+- Baris diawali tanda minus (-) otomatis menjadi warna merah
+```
+
+
+> [!NOTE]
+> Garis tepi dan judul berwarna biru (informasi umum).
+
+> [!TIP]
+> Garis tepi dan judul berwarna hijau (tips atau pencapaian).
+
+> [!IMPORTANT]
+> Garis tepi dan judul berwarna ungu (hal penting).
+
+> [!WARNING]
+> Garis tepi dan judul berwarna kuning/oranye (perhatian).
+
+> [!CAUTION]
+> Garis tepi dan judul berwarna merah (peringatan keras).
+
+$\color{red}{\text{Teks ini berwarna merah}}$
+
+$\color{#0969da}{\textbf{Teks biru dan cetak tebal}}$
+
+$\color{#2ea44f}{\text{Hijau menggunakan kode warna Hex}}$
+
+
+
 - **04 Des 2026:** Menguasai struktur dasar repositori dan Markdown.
 - **05 Des 2026:** Menyusun halaman portofolio utama.
 
