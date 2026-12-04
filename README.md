@@ -8,10 +8,7 @@
 
 **`Physical Security Professional | Informatics students | Cyber Security`**
 
-*[Matius 7:7–8 TB]
-Mintalah, maka akan diberikan kepadamu. Carilah, maka kamu akan mendapatkan. Ketoklah, maka pintu akan dibukakan bagimu. 
-
-Karena setiap orang yang meminta, menerima dan setiap orang yang mencari, mendapat dan setiap orang yang mengetok, baginya pintu dibukakan.*
+*[Matius 7:7–8 TB] Mintalah, maka akan diberikan kepadamu. Carilah, maka kamu akan mendapatkan. Ketoklah, maka pintu akan dibukakan bagimu.Karena setiap orang yang meminta, menerima dan setiap orang yang mencari, mendapat dan setiap orang yang mengetok, baginya pintu dibukakan.*
 
 <br>
 
